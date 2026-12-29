@@ -4,22 +4,16 @@ feed: show
 date: 29-12-2026
 ---
 
-I help teams build software with AI. I wanted to build something of my own with it. So I built a cricket game.
+Summer in Australia means cricket. I was inspired to create a game to help people learn the fielding names - which are cryptic and confusing to anyone new to the sport.
 
 **[Play Silly Point](https://snowmonkeylab.github.io/silly-point/)**
 
 [![Silly Point: a 3D cricket ground with fielders set around the pitch](/assets/img/silly-point.jpg)](https://snowmonkeylab.github.io/silly-point/)
 
-The game teaches the fielding positions. You learn them in the nets. Then you play real matches. You bat, you bowl, you set the field. It starts on a village green and ends at The Ashes.
+You learn them in the nets. Then you play real matches. You bat, you bowl, you set the field. It starts on a village green and ends at The Ashes.
 
-I wrote no code. I talked to Claude. I played what it made and told it what was wrong.
+I wrote no code, it was all built using Claude (mostly Opus) with a bump to use three.js. I played what it made and told it what was wrong. It played hundreds of matches against itself to test the balance.
 
-The batter would not hit at the slips. Gully came up too often. The bat sounded like metal. I got out more than the computer did.
-
-It fixed each one. It played hundreds of matches against itself to test the balance. It was fast and it did not tire.
-
-But it did not know cricket. I did. That was the job.
-
-The AI builds. You judge. That is true at work, and it was true here.
+I worked with it to teach it the nuances of cricket.
 
 The source is on [GitHub](https://github.com/snowmonkeylab/silly-point).
