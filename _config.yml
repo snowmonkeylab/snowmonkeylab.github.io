@@ -19,7 +19,7 @@
 # in the templates via {{ site.myvariable }}.
 
 # URL is the base hostname with protocol for your site, eg http://example.com
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://snowmonkeylab.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 
 # If you want to install this jekyll in a subpath (eg /digitalgarden) set it here. 
 # Else keep it Empty (DON'T PUT /; Keep it empty)
@@ -30,7 +30,7 @@ baseurl: ""
 heading: Snow Monkey Lab # Change this 
 content: 
 copyright:  
-  year: © 2024
+  year: © 2026
   msg: Snow Monkey Lab
 
 # Set title and content for private & broken link tooltop
@@ -61,7 +61,6 @@ theme: null
 plugins:
   - jekyll-feed 
   - jekyll-sitemap 
-  - jekyll-tidy
     
 ## Enable Collections
 ## Suggested collects are "notes" "lists" and "blog"
