@@ -8,6 +8,8 @@ I spend my working days helping teams bring AI into how they build software. I w
 
 **[Play Silly Point](https://snowmonkeylab.github.io/silly-point/)**
 
+[![Silly Point: a 3D cricket ground with fielders set around the pitch](/assets/img/silly-point.jpg)](https://snowmonkeylab.github.io/silly-point/)
+
 ###### What it is
 You learn the field in the nets, one group of positions at a time, and you can't move on until you've got every position in the group right. Then you captain a side through real matches: win the toss, bat an innings, bowl an innings. Set your field where the batter will hit, and find the gaps when it's your turn to bat. There are four levels, from a village green up to The Ashes, and the players have names like Duncan Duck and Norm No-ball.
 
